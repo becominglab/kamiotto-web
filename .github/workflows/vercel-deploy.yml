@@ -1,0 +1,21 @@
+# main に変更が入ったら、Vercel のデプロイフックを呼んで本番に公開する。
+# Claude など GitHub App 経由の push は Vercel（Hobby プラン）が自動では公開しないため、その代わり。
+# 必要なもの: リポジトリの Secrets に VERCEL_DEPLOY_HOOK（Vercel のデプロイフック URL）を登録しておく。
+name: Vercel に公開
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: デプロイフックを呼ぶ
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "VERCEL_DEPLOY_HOOK が未登録のため、公開をスキップしました。"
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK"
