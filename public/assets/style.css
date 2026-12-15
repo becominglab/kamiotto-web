@@ -129,3 +129,7 @@ mark.todo { background: #fff3a6; color: #6b4a00; padding: 0 .3em; border-radius:
   .voices { grid-template-columns: repeat(3, 1fr); }
   .defs { grid-template-columns: 1fr 1fr; }
 }
+.toc { background: #fff; border: 1.5px solid var(--orange); border-radius: 16px; padding: 16px 22px; margin: 2em 0; }
+.toc-label { font-size: .78rem; letter-spacing: .14em; color: var(--orange-deep); margin: 0 0 .4em; }
+.toc ol { margin: 0; padding-left: 1.4em; }
+.toc li { margin: .3em 0; }
