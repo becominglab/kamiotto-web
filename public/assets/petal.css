@@ -1,0 +1,27 @@
+.petal-split,.petal-quote,.petal-invite,.petal-journey,.petal-talk{background:linear-gradient(140deg,#fff3e9,#faf7f0 60%,#edf4ef);border-radius:24px 4px;padding:clamp(18px,3vw,38px);margin:28px auto;color:#533b2d;box-sizing:border-box}
+.petal-split{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:20px;max-width:980px}
+.petal-split .inner{padding:0;margin:0}
+.petal-split .petal-chart{margin:0;padding:8px;background:#fffdf9;border:1px solid #eee1d6;border-radius:50% 50% 16px 16px;text-align:center;box-shadow:0 12px 32px #7646260d}
+.petal-chart img,#again{width:100%;max-width:400px;margin:auto;display:block;height:auto}
+.petal-chart figcaption{font:14px/1.9 sans-serif;color:#765744}
+.petal-chart b{color:#9b431a}.petal-chart b+b{color:#176a70}
+main .du p.petal-serif,#tool15 p.petal-serif,.petal-quote blockquote{font:500 clamp(19px,2.2vw,25px)/1.9 var(--serif);color:#76401e;margin:15px 0}
+#tool15,#saved,#before,#learn,#stage1,#stage2,#stage3,#terms{scroll-margin-top:160px}
+.petal-quote{display:flex;align-items:center;gap:24px}
+.petal-face{border-radius:50%;width:112px;height:112px;flex-shrink:0;object-fit:cover}
+.petal-invite{text-align:center;background:white}
+#tool15 .petal-invite h2{font-size:clamp(18px,3vw,26px)!important;margin-top:18px}
+#tool15 .petal-invite p{max-width:420px;margin:14px auto}
+#tool15 #talk16,.petal-split .duBtn{display:inline-block;color:#fff!important;background:#90431e!important;text-decoration:none;border-radius:30px;padding:14px 21px;font-weight:500;line-height:1.6;max-width:100%}
+.petal-more summary{cursor:pointer;color:#85411f}
+.petal-talk p{background:white;border-radius:2px 20px 20px;padding:14px 20px;max-width:77%!important;margin:16px auto 16px 0!important}
+.petal-talk p:nth-of-type(2){background:#e2efea;color:#235853;border-radius:20px 2px 20px 20px;margin-left:auto!important;margin-right:0!important}
+main .du .petal-letter{background:repeating-linear-gradient(transparent 0 35px,#aa81551a 35px 36px),#fffaf1;border:1px solid #eedcc4;padding:26px;box-shadow:0 12px 24px #9348170a}
+main .du .petal-letter p{font-family:var(--serif);line-height:36px}
+.petal-copy{border:none;background:none;color:#834020;cursor:pointer;text-decoration:underline;line-height:2;padding:10px 0;font:inherit}
+.petal-journey ol{padding-left:24px}.petal-journey li{padding:8px}.petal-journey b{display:block;color:#80401e}
+.petal-steps{display:flex;flex-wrap:wrap;gap:10px}.petal-steps a{padding:12px;background:#f9f1e8}
+@media(max-width:700px){.petal-split,.petal-quote{display:block}.petal-split .petal-chart{margin:24px auto 0;max-width:290px}.petal-quote .petal-face{display:block;margin:auto auto 14px;width:90px;height:90px}.petal-invite{padding:14px}#tool15 #talk16{font-size:15px;padding:13px}.petal-steps a{width:100%}.petal-split .inner{width:100%}main .du p.petal-serif{font-size:18px}.petal-split small{font-size:13px}}
+main .du .petal-top{font-size:15px;line-height:1.85;margin:8px 0 18px}
+.petal-top a{display:inline-block;color:#864023!important;padding:8px 0;text-underline-offset:5px}
+@media(max-width:700px){body:has(.lab14) .site-header{position:static}main article.page.du.lab14{padding-top:18px}.petal-split,.petal-quote{margin-top:15px}.petal-quote blockquote{font-size:17px;padding:12px}.petal-split>div>p{margin:10px 0!important}.petal-split .duBtn{margin:8px 0!important}}

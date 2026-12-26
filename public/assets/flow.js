@@ -19,7 +19,7 @@ if(route==='/compass'){
  document.head.append(script)
  loveTag('event','page_view',{page_location:locationOnly,send_to:gaId})
 }
-const via=route==='/first'&&document.referrer.split(/[?#]/)[0]===location.origin+'/compass'
+const via=route==='/first'&&(document.referrer.split(/[?#]/)[0]===location.origin+'/compass'||new URLSearchParams(location.search).get('from')==='compass')
 function track(stage){
  loveTag('event','love_'+stage+'_'+source,{send_to:gaId,page_location:locationOnly,transport_type:'beacon'})
 }
