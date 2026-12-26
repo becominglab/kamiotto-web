@@ -6,7 +6,7 @@
 <url><loc>https://kamiotto.jp/contact</loc></url>
 <url><loc>https://kamiotto.jp/families</loc></url>
 <url><loc>https://kamiotto.jp/faq</loc></url>
-<url><loc>https://kamiotto.jp/features</loc></url>
+<url><loc>https://kamiotto.jp/features</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/features/anger</loc></url>
 <url><loc>https://kamiotto.jp/features/conversation</loc></url>
 <url><loc>https://kamiotto.jp/features/midlife</loc></url>
@@ -15,8 +15,8 @@
 <url><loc>https://kamiotto.jp/first</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/kamiotto</loc></url>
 <url><loc>https://kamiotto.jp/koza</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://kamiotto.jp/letters</loc></url>
-<url><loc>https://kamiotto.jp/notes</loc></url>
+<url><loc>https://kamiotto.jp/letters</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://kamiotto.jp/notes</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/notes/10nen-tsuzuku-shukan</loc></url>
 <url><loc>https://kamiotto.jp/notes/after-apology</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/notes/after-children</loc><lastmod>2026-12-27</lastmod></url>
@@ -48,7 +48,7 @@
 <url><loc>https://kamiotto.jp/notes/homecoming-tension</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/notes/in-law-invitation</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/notes/itta-noni-yatte-kurenai</loc></url>
-<url><loc>https://kamiotto.jp/notes/jibun-mo-shiawase-ni</loc></url>
+<url><loc>https://kamiotto.jp/notes/jibun-mo-shiawase-ni</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/notes/jibun-wo-semenai-furikaeri</loc></url>
 <url><loc>https://kamiotto.jp/notes/jikan-dorobo</loc></url>
 <url><loc>https://kamiotto.jp/notes/jinsei-no-sekkeizu</loc></url>
@@ -101,4 +101,10 @@
 <url><loc>https://kamiotto.jp/start</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/story</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/week</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://kamiotto.jp/report</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://kamiotto.jp/letters/after-children</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://kamiotto.jp/letters/listen</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://kamiotto.jp/letters/anger</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://kamiotto.jp/letters/thanks</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://kamiotto.jp/letters/jibun-mo-shiawase-ni</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

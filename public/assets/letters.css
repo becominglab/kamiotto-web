@@ -1,0 +1,30 @@
+.post27,.journal,.scenes27,.trial,dialog{color:#553929}
+#moods{scroll-margin-top:90px}
+#moods .select16{display:flex;justify-content:center;max-width:820px;margin:auto;gap:9px}
+#moods button{font-size:1rem;min-height:46px;line-height:1.6;padding:9px 18px;text-wrap:balance}
+#moods .mood16 a{display:inline-block;padding:7px 0;font-size:1rem}
+.paper a,.journal a,.post27 a,.trial a{color:#884124;text-decoration-thickness:1px;text-underline-offset:5px}
+.post27{padding:4rem 0;max-width:740px}
+.journal{max-width:720px;line-height:2.1;font-size:1.05rem}
+.journal h1,.journal h2,.scenes27 h3,.post27 h2{font-family:var(--serif,serif);font-weight:500;text-wrap:balance;line-height:1.65;margin:1em 0}
+.journal h1{font-size:clamp(1.55rem,4vw,2.3rem)}
+.journal blockquote{margin:2em 0;padding:1.4em 1.2em;background:#fff4ea;border-radius:2rem 0;font:1.17rem/2 var(--serif,serif)}
+.journal cite,.scenes27 small,.journal small{display:block;font:normal .9rem/1.9 system-ui;margin:.7rem 0;color:#824325}
+.paper{display:grid;margin:1.5rem 0 2rem}
+.paper a{padding:1.05rem 0;text-decoration:none;border-top:1px solid #ddcaba;font:1.1rem/1.8 var(--serif,serif)}
+.paper a:last-child{border-bottom:1px solid #ddcaba}
+.paper a:hover{text-decoration:underline}
+body main img.inkface{width:94px;height:94px;border-radius:50%;object-fit:cover;margin:0 0 1rem}
+#sample27 label{display:block;padding:.8rem 0}
+#sample27 fieldset{border:0;padding:0;margin:0;min-width:0}
+#sample27 select{display:block;max-width:100%;padding:10px;background:white;color:inherit;font:inherit;border:1px solid #ab8268;border-radius:8px}
+#sample27 output{display:block;white-space:pre-line;background:#fff4e9;margin-top:1rem}
+#sample27 output:not(:empty){padding:1rem}
+#sample27 button,dialog button{padding:.8em 1em;margin:.3em .25em .3em 0;border-radius:2em;background:#854024;color:white;border:0;font-size:1rem;cursor:pointer}
+dialog{width:min(86%,440px);box-sizing:border-box;border:0;border-radius:1.5rem;background:#fffcf6;padding:1.6rem;line-height:1.9}
+dialog::backdrop{background:#37221575}
+.trial{text-align:center;font-size:.86rem;padding:1em;background:#fff6ed}
+.scenes27 details summary{font-size:1rem;cursor:pointer}
+.scenes27 details h3{color:#884124;margin:.5em 0;font-size:1.25rem}
+[hidden]{display:none!important}
+@media(max-width:640px){#moods .select16{display:grid;grid-template-columns:1fr}#moods button{width:100%;font-size:.96rem;padding:8px 6px}#moods .mood16{margin-top:1rem}.journal{padding:2rem 6%}}
