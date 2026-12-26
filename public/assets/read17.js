@@ -16,27 +16,9 @@ if(input){
  }
  input.oninput()
 }
-const sel=query('#area15'),box=query('#mirror17')
-if(box){
- const prompts=['話したかったことを、まず一行だけ。','ほっとする場所や時間を、一つ守るとしたら。','気づいてもらえたらうれしいことは、何ですか。','今日はどこから先を誰かに任せたかったですか。','安心してお金を使えた日のことを思い出せますか。','自分のために、どの時間を空けておきたいですか。','引き受ける前に、相談したいことはありますか。','来年の夕暮れ、どんなふうに過ごしたいですか。']
- function reflect(){
- const i=axes14.findIndex(x=>x[0]===sel.value)
- box.hidden=i<0
- if(i<0)return
- let pair=[0,1].map(x=>Number(document.querySelector('#r'+x)?.value))
- box.textContent=''
- const quote=document.createElement('blockquote');quote.textContent=prompts[i];box.append(quote)
- const more=document.createElement('a');more.href='/notes/'+['silence','repair','thanks','anger','values','stress','listen','harmony'][i];more.textContent='この気持ちに近い読み物を開く';more.target='_blank';more.rel='noopener';box.append(more)
- }
- sel.addEventListener('change',reflect)
- query('#reset15').addEventListener('click',reflect)
-}
 })();
 (()=>{
 const el=id=>document.getElementById(id)
-document.querySelectorAll('[data-example]').forEach(btn=>btn.onclick=()=>{
- document.querySelectorAll('[data-example]').forEach(b=>{b.setAttribute('aria-pressed',b===btn);el('demo'+b.dataset.example).hidden=b!==btn})
-})
 if(el('week18')){
  const list=[...document.querySelectorAll('#week18 textarea')],status=t=>el('status18').textContent=t
  el('save18').onclick=()=>{
@@ -56,8 +38,3 @@ if(el('week18')){
  el('wipe18').onclick=()=>{if(confirm('画面の言葉を消しますか？ 端末のファイルは残ります。')){list.forEach(t=>t.value='');status('この画面の言葉を消しました。')}}
 }
 })();
-if(document.querySelector('#copyWork'))document.querySelector('#copyWork').onclick=async()=>{
- const data=[...document.querySelectorAll('.work18 label')].map(e=>e.firstChild.textContent+'\n'+e.querySelector('textarea').value).join('\n\n')
- const hint=document.getElementById('noticeWork')
- try{await navigator.clipboard.writeText(data);hint.textContent='メモをコピーしました。'}catch{let box=document.createElement('textarea');box.readOnly=true;box.value=data;hint.textContent='下の文章を選択してコピーできます。';hint.append(box);box.select()}
-}

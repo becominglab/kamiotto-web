@@ -1,4 +1,4 @@
-const axes14=[["会話", "今日あったことを、気負わずに話せていますか。", "どんなときに、最後まで聴いてもらえたと感じますか。", "「今はアドバイスより、少し聴いてほしい」と伝えてみる。"], ["安心感", "気を張らずに、自分の気持ちでいられますか。", "どんな場所や時間なら、ほっとできますか。", "自分が落ち着ける時間を短くても一つ確保する。"], ["感謝", "互いの小さな心遣いに気づける余裕がありますか。", "本当は、何に気づいてほしかったですか。", "今日、自分がしてきたことを一つねぎらう。"], ["家事", "暮らしを支える負担を、納得のいく形で分けられていますか。", "準備から片づけまで、どこを一緒に担ってほしいですか。", "食事の支度のうち、一つだけ分けたい作業を書き出す。"], ["お金", "お金のことを、安心して話せていますか。", "どんなことに、安心してお金を使いたいですか。", "金額を決める前に、大切にしたい使い道を一つ考える。"], ["仕事", "お互いの仕事や挑戦を応援できていますか。", "家の中でも外でも、今の自分のどんな頑張りを知ってほしいですか。", "今週できたことを自分のために一行だけ残す。"], ["家族", "大切にしたい人と、望む時間を過ごせていますか。", "いつもの一週間に、どんな時間が増えたらうれしいですか。", "一緒に過ごしたい時間を手帳に鉛筆で書いてみる。"], ["未来", "二人のこれからについて、心を開いて話せますか。", "何年か先に振り返ったとき、どんな一日を思い出したいですか。", "一年後、二人で過ごしたい休日の朝を想像する。"]];
+const axes14=[["会話", "今日あったことを、気負わずに話せていますか。"], ["安心感", "気を張らずに、自分の気持ちでいられますか。"], ["感謝", "互いの小さな心遣いに気づける余裕がありますか。"], ["家事", "暮らしを支える負担を、納得のいく形で分けられていますか。"], ["お金", "お金のことを、安心して話せていますか。"], ["仕事", "お互いの仕事や挑戦を応援できていますか。"], ["家族", "大切にしたい人と、望む時間を過ごせていますか。"], ["未来", "二人のこれからについて、心を開いて話せますか。"]];
 (()=>{
 const $=id=>document.getElementById(id), axes=axes14, names=axes.map(a=>a[0]), empty=()=>names.map(()=>null)
 let values=[empty(),empty()],at=Math.max(0,names.indexOf(decodeURIComponentSafe(location.hash.slice(1)))),focus=-1,started=false,finished=false
@@ -53,16 +53,16 @@ $('skip16').onclick=()=>{if(at===7)result();else open(at+1)}
 $('talk16').onclick=()=>track('resultcta')
 $('back15').onclick=()=>open(at-1)
 $('finish15').onclick=result
-$('reset15').onclick=()=>{if(confirm('この画面の数字とメモをすべて消しますか？')){values=[empty(),empty()];focus=-1;for(const id of ['keep','leave','grow'])$(id).value='';$('area15').value='';$('wish').value=$('step').value='';$('hint15').textContent='';$('saved').removeAttribute('src');$('download').removeAttribute('href');open(0)}}
-$('area15').onchange=e=>{focus=names.indexOf(e.target.value);$('hint15').textContent=focus<0?'':axes[focus][2]+'　小さな一歩の例：'+axes[focus][3];paint()}
-for(const id of ['wish','step','keep','leave','grow'])$(id).oninput=()=>$('saved').hidden=true
+$('reset15').onclick=()=>{if(confirm('この画面の数字とメモをすべて消しますか？')){values=[empty(),empty()];focus=-1;$('area15').value='';$('wish').value='';$('saved').removeAttribute('src');$('download').removeAttribute('href');open(0)}}
+$('area15').onchange=e=>{focus=names.indexOf(e.target.value);paint()}
+$('wish').oninput=()=>$('saved').hidden=true
 $('save15').onclick=()=>{
  const canvas=document.createElement('canvas');canvas.width=1440;canvas.height=5300;const c=canvas.getContext('2d');c.scale(2,2)
  c.fillStyle='#fffaf3';c.fillRect(0,0,720,2650);c.fillStyle='#633e2d';c.font='40px serif';c.fillText('私のLOVEコンパス',48,83)
  c.font='22px sans-serif';c.fillText(new Date().toLocaleDateString('ja-JP'),510,80);c.fillStyle=colors[0];c.fillText('実線　今の私',145,146);c.fillStyle=colors[1];c.fillText('破線　望む未来',390,146);chart(c,values,160)
  let y=812
  function write(title,text){c.font='24px sans-serif';c.fillStyle=colors[0];c.fillText(title,48,y);y+=43;c.font='27px serif';c.fillStyle='#463732';let l='';for(const t of (text.trim()||'—').replace(/\s+/g,' ')){if(c.measureText(l+t).width>620){c.fillText(l,48,y);y+=38;l=''}l+=t}c.fillText(l,48,y);y+=69}
- write('大切にしたいこと',focus<0?'まだ、探しているところ':names[focus]+'　'+axes[focus][2]);write('本当は、どうしたかった？',$('wish').value);if($('keep').value.trim())write('今のまま、大切にしたいこと',$('keep').value);if($('leave').value.trim())write('そろそろ手放したいこと',$('leave').value);if($('grow').value.trim())write('これから育てたいこと',$('grow').value);write('私が選ぶ、小さな一歩',$('step').value)
+ write('気になる項目',focus<0?'—':names[focus]);write('心に残ったひと言',$('wish').value)
  c.font='21px sans-serif';c.fillStyle=colors[1];c.fillText('神夫養成研究所　　kamiotto.jp/compass　　 — は未回答',48,y)
  const out=document.createElement('canvas');out.width=1440;out.height=(y+46)*2;out.getContext('2d').drawImage(canvas,0,0)
  $('saved').src=$('download').href=out.toDataURL();$('saved').hidden=false;track('card');$('saved').scrollIntoView({block:'start'})
