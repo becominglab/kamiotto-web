@@ -32,3 +32,7 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('a')
  if(a?.hostname==='lin.ee'&&a.closest('main'))track(route==='/first'?(via?'linecheck':'lineother'):'inquiry')
 })
+document.addEventListener('click',e=>{
+ const host=e.target.closest('a')?.hostname
+ if(['becominglab.life','dairyuc.jp'].includes(host))loveTag('event','partner_click',{destination:host,page_location:locationOnly,send_to:gaId})
+})
