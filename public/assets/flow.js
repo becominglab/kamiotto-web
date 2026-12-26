@@ -13,11 +13,11 @@ try{sessionStorage.setItem('love_origin',source)}catch{}
 const locationOnly=location.origin+route
 loveTag('js',new Date())
 loveTag('config',gaId,{send_page_view:false,page_location:locationOnly,allow_google_signals:false,allow_ad_personalization_signals:false})
-if(route==='/compass'){
+if(route==='/compass'||route==='/week'){
  const script=document.createElement('script')
  script.src='https://www.googletagmanager.com/gtag/js?id='+gaId
  document.head.append(script)
- loveTag('event','page_view',{page_location:locationOnly,send_to:gaId})
+ if(route==='/compass')loveTag('event','page_view',{page_location:locationOnly,send_to:gaId})
 }
 const via=route==='/first'&&(document.referrer.split(/[?#]/)[0]===location.origin+'/compass'||new URLSearchParams(location.search).get('from')==='compass')
 function track(stage){
@@ -30,7 +30,11 @@ if(route==='/families')track('families')
 if(route==='/koza')track('course')
 document.addEventListener('click',e=>{
  const a=e.target.closest('a')
- if(a?.hostname==='lin.ee'&&a.closest('main'))track(route==='/first'?(via?'linecheck':'lineother'):'inquiry')
+ if(!a||!a.closest('main'))return
+ const step=a.dataset.intent
+ if(['reserve','fallback','terms','after','interest'].includes(step))track(step)
+ else if(a.origin===location.origin&&a.pathname==='/first')track(route==='/first'?'jump':'tofree')
+ if(['lin.ee','line.me'].includes(a.hostname))track(route==='/first'?(via?'linecheck':'lineother'):'inquiry')
 })
 document.addEventListener('click',e=>{
  const host=e.target.closest('a')?.hostname
