@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://kamiotto.jp/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://kamiotto.jp/book</loc></url>
+<url><loc>https://kamiotto.jp/book</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://kamiotto.jp/compass</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://kamiotto.jp/contact</loc></url>
 <url><loc>https://kamiotto.jp/families</loc></url>
@@ -109,4 +109,5 @@
 <url><loc>https://kamiotto.jp/letters/jibun-mo-shiawase-ni</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://kamiotto.jp/after</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://kamiotto.jp/notes/my-own-life</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://kamiotto.jp/tomorrow</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
