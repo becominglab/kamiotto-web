@@ -1,0 +1,2 @@
+ const copy=document.querySelector('#copy30')
+ if(copy)copy.onclick=async()=>{const f=document.querySelector('#template30'),p=document.querySelector('#copied30');f.select();try{await navigator.clipboard.writeText(f.value);p.textContent='文例をコピーしました。送信はしていません。'}catch{p.textContent='選択された文をコピーしてください。'}}

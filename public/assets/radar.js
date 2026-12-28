@@ -44,6 +44,10 @@ function open(i,move=true){
  });paint();if(move)$('inputbox').scrollIntoView({block:'start'})
 }
 function result(){
+ resetChoice()
+ const gaps=names.map((n,i)=>values.every(v=>v[i]!=null)?Math.abs(values[1][i]-values[0][i]):null)
+ const max=Math.max(0,...gaps)
+ $('hint29').textContent=max?'「今の私」と「望む未来」で、線が離れたところは「'+names.filter((n,i)=>gaps[i]===max).join('・')+'」。そこから眺めても、別のところに目を留めても。':'数字をつけにくい日も、今のまま振り返れます。'
  $('inputbox').hidden=true;$('result').hidden=false;paint()
  if(!finished&&started&&values.some(a=>a.some(x=>x!=null))){track('finish');finished=true}
  $('result').scrollIntoView({block:'start'})
@@ -67,5 +71,13 @@ $('save15').onclick=()=>{
  const out=document.createElement('canvas');out.width=1440;out.height=(y+46)*2;out.getContext('2d').drawImage(canvas,0,0)
  $('saved').src=$('download').href=out.toDataURL();$('saved').hidden=false;track('card');$('saved').scrollIntoView({block:'start'})
 }
+const moods=Array.from(document.querySelectorAll('.mood29 button')), invite=$('talk16').parentElement.querySelector('h2'), intro=invite.nextElementSibling
+const answers=[
+['今日も、ずいぶん頑張った。','少し肩の力を抜ける時間を。','誰かのために動き続けた一日。休みたいと思った瞬間から、昌代と振り返れます。'],
+['そばにいてくれるだけでなく、私の話も聴いてほしかった。','寂しかった、そのひと言から。','同じ部屋で別々のことをしていた夜。どんなことを話したかったのか、急がず伺います。'],
+['今はまだ、名前のない気持ち。','答えが出ていなくても。','うまく言えないまま、気になった出来事を一つだけ。黙って考える時間も大切にします。'],
+['これからの二人に、どんな時間があったらうれしいだろう。','まずは、あなたの描く未来から。','五年後のことでも、次の日曜日のことでも。ご主人の同席なしで、お一人の願いを伺います。']]
+function resetChoice(){moods.forEach(b=>b.setAttribute('aria-pressed','false'));$('word29').textContent='';invite.textContent='うまく話せなくても大丈夫。';intro.textContent='今の気持ちから、昌代さんと二人で整理しませんか。'}
+moods.forEach((b,i)=>b.onclick=()=>{const active=b.getAttribute('aria-pressed')==='true';resetChoice();if(!active){b.setAttribute('aria-pressed','true');$('word29').textContent=answers[i][0];invite.textContent=answers[i][1];intro.textContent=answers[i][2]}})
 open(at,false);$('tool15').hidden=false
 })()
