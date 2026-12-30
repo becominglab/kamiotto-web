@@ -20,8 +20,11 @@ if(route==='/compass'||route==='/week'){
  if(route==='/compass')loveTag('event','page_view',{page_location:locationOnly,send_to:gaId})
 }
 const via=route==='/first'&&(document.referrer.split(/[?#]/)[0]===location.origin+'/compass'||new URLSearchParams(location.search).get('from')==='compass')
+const articles36=["10nen-tsuzuku-shukan", "after-apology", "after-children", "after-yes", "aite-ga-dou-suruka", "always-agree", "anger", "anniversary-gap", "asking-for-rest", "birthday-wish", "cancelled-plans", "caring-parents", "chugaku-juken-de-kizuita", "different-shifts", "dislike", "dislike-and-stay", "docchi-ga-tadashii", "empty-chair", "family-visit", "fifties-two", "forties-weekend", "friendship-envy", "future-home", "gaman-wa-bitoku-dewa-nai", "hajimete-no-kouza-zenya", "happa-dewa-naku-nekko", "harmony", "hobby-calendar", "homecoming-tension", "in-law-invitation", "itta-noni-yatte-kurenai", "jibun-mo-shiawase-ni", "jibun-wo-semenai-furikaeri", "jikan-dorobo", "jinsei-no-sekkeizu", "jiritsu-no-goal", "kako-no-sentaku", "kamiotto-toha", "listen", "long-message", "money-table", "morning-after", "my-own-life", "my-spending", "new-names", "night-shift", "note-hajimemashita", "one-word-reply", "only-children", "otto-wo-kaenakutemo", "otto-wo-tayoru", "phone-at-table", "quiet-meal", "repair", "retirement-lunch", "saigo-kara-gyakusan", "same-fight", "separate-rooms", "shiawase-na-katei-mo-nido", "shiawase-wa-katei-kara", "shocho-jikoshokai", "shukan-no-iryoku", "silence", "silent-days", "stress", "support", "taisetsu-na-mono-wo-saki-ni", "tarinai-tokoro-bakari", "thanks", "tiny-irritations", "too-tired-to-talk", "unfinished-sentence", "values", "wagamama-onna-toha", "watashi-bakkari", "watashi-mo-tanoshinde-ii", "watashi-wa-koushitai", "weekend-rest", "win-win-ga-kurushii", "work-again", "work-at-home", "yuretemo-modoreru-jiku"]
+const key36=route.startsWith('/notes/')?route.split('/')[2]:route==='/first'?new URLSearchParams(location.search).get('from'):''
+const code36=articles36.indexOf(key36)
 function track(stage){
- loveTag('event','love_'+stage+'_'+source,{send_to:gaId,page_location:locationOnly,transport_type:'beacon'})
+ loveTag('event','love_'+stage+'_'+source,{article_id:code36>=0?"note_"+(code36+1):"other",send_to:gaId,page_location:locationOnly,transport_type:'beacon'})
 }
 if(route.startsWith('/notes/'))track('note')
 if(route==='/compass')track('view')
@@ -38,7 +41,7 @@ document.addEventListener('click',e=>{
 })
 ;/* GA4 events: only allowlisted host names and fixed labels. No form fields. */
 (function () {
-  const sites = ['becominglab.life','kamiotto.jp','dairyuc.jp']
+  const sites = ['becominglab.life','kamiotto.jp','dairyuc.jp','nishikichorunningclub.becominglab.life']
   const host = location.hostname.replace(/^www\./,'')
   if (!sites.includes(host) || window.siteRoutes27) return
   window.siteRoutes27 = true

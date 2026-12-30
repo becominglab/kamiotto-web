@@ -1,0 +1,28 @@
+body .gentle35{box-sizing:border-box;display:block;width:min(92%,850px);margin:54px auto;padding:clamp(21px,4vw,46px);background:#edf4f1;color:#183d41;line-height:1.95;text-align:left;letter-spacing:.03em;font-size:16px}
+body article .gentle35,body:has(.petal-top,.invite34,.ask27,.terms30) .gentle35{background:#fbf3ed;color:#633e35;border-radius:3px 38px 3px 3px;width:100%}
+body .gentle35 h2{font:500 clamp(21px,3.8vw,29px)/1.65 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.04em;color:inherit;margin:0 0 16px}
+body .gentle35 p{font-size:16px;line-height:1.95;color:inherit;margin:12px 0 20px}
+body .gentle35 a:not(.ask27,.linego){display:block;font-size:16px;border-top:1px solid #8885;color:inherit;text-decoration:none;padding:14px 0;line-height:1.75;font-weight:600}
+body .gentle35 a:hover{text-decoration:underline}
+body .gentle35 small{display:block;font-size:14px;font-weight:400}
+body .gentle35 summary{cursor:pointer;padding:12px 0}
+body #mytime a.ask27,body #mytime a.linego{box-sizing:border-box;display:block;width:100%;max-width:100%;white-space:normal;background:#874638;color:white;padding:15px 12px;text-align:center;font-size:16px;border-radius:28px;line-height:1.6}
+#walk35,#difference,#mytime{scroll-margin-top:100px}
+body .scene36{margin:60px auto;max-width:660px;scroll-margin-top:90px;color:#633e35}
+body .scene36 h3{font:500 22px/1.6 "Yu Mincho",serif;margin:30px 0 10px}
+body .scene36 img{width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:52px 4px 4px 4px;margin-top:22px}
+body .scene36 details{padding:16px 0;border-top:1px solid #dfcfc1}body .scene36 summary{cursor:pointer;font-weight:bold}body .scene36 p{line-height:2;font-size:16px}
+#walk35{scroll-margin-top:85px}
+
+body .invite34{margin:3rem auto;padding:clamp(22px,5vw,48px);background:#f9eade;border:1px solid #efd6bf;text-align:center;border-radius:55px 6px 55px 6px;color:#55362c;scroll-margin-top:96px}
+body .invite34 img{margin:0 auto 12px;border-radius:50%;object-fit:cover;width:78px;height:78px}
+body .invite34 small{display:block;font:14px/1.8 var(--sans);color:#745340}
+body .invite34 h2{font:500 clamp(21px,4vw,30px)/1.65 var(--serif);background:none;border:0;padding:0;margin:18px auto}
+body .invite34 p{font:16px/2 var(--sans);margin:10px auto;max-width:28em;text-align:left}
+body .invite34 a{display:inline-block;color:white!important;background:#a54720;text-decoration:none;padding:15px 20px;border-radius:35px;font:bold 16px/1.6 var(--sans);margin:15px auto}
+body .invite34 a:hover{background:#823816}
+body #welcome34[hidden],body .petal-top[hidden]{display:none!important}
+body #welcome34:not([hidden])+.petal-top{display:none!important}
+body .invite34 a{letter-spacing:0;padding:14px 12px;text-wrap:balance}
+@media(max-width:400px){body .invite34{padding:20px 15px}body .invite34 a{font-size:15px}body .invite34 p{line-height:1.8}body .invite34 h2{font-size:20px;margin:12px auto}body .invite34 img{margin-bottom:4px}}
+body #welcome34[hidden]{display:none!important}

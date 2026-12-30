@@ -1,6 +1,6 @@
 /* GA4 events: only allowlisted host names and fixed labels. No form fields. */
 (function () {
-  const sites = ['becominglab.life','kamiotto.jp','dairyuc.jp']
+  const sites = ['becominglab.life','kamiotto.jp','dairyuc.jp','nishikichorunningclub.becominglab.life']
   const host = location.hostname.replace(/^www\./,'')
   if (!sites.includes(host) || window.siteRoutes27) return
   window.siteRoutes27 = true
